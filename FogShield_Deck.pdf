@@ -1,0 +1,212 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+3 0 obj
+<< /Length 541 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (FogShield Rider Alert) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (A voice-first pre-ride fog warning for) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (two-wheeler riders and pedestrians.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (Shubham Jain - VIT Bhopal - Solo) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (Theme 02: Protecting Two-Wheeler Riders) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 210 Td (and Pedestrians) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 1/10) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 660 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (The problem) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (Dense winter fog on unlit north-Indian roads drops) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (visibility below safe braking distance.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (Two-wheeler occupants: 46.2% of 2024 road deaths.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (Pedestrians: 20.6%. Rural areas: 70.8%.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 176 Td (Riders have no cabin, no fog lamps, and no warning) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 142 Td (before they set out.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 2/10) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 594 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (Who, where, when) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (Delivery riders, milk collectors, guards and pre-dawn) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (commuters around Agra / UP in Dec-Jan.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (The dangerous decision is made at the door, before) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (departure - so the alert must arrive then, in the) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 210 Td (rider's language, by voice.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 3/10) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 634 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (The solution) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (Pick place + rider type, get:) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 312 Td (- Risk level: GREEN / YELLOW / ORANGE / RED) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (- Safe-speed cap from braking physics) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (- Spoken Hinglish warning) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 210 Td (- Rider checklist + shareable group message) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 142 Td (One tap. No account. Low-end phone browser.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 4/10) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Length 712 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (How it works) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (Live Open-Meteo weather: visibility, dew point,) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (humidity, wind.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (Fog-formation detection from dew-point spread warns) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (before visibility collapses.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 176 Td (Speed cap = fastest speed whose stopping distance) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 142 Td (\(2.5 s reaction + wet-road braking\) fits in half) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 108 Td (the visible road.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 5/10) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 664 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (Demo: RED morning, Agra) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (60 m visibility -> speed cap 25 km/h.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 312 Td ('Agra mein ghana kohra hai... safar taal dein.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (Speed 25 kilometre per hour se zyada bilkul nahi,) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (reflective jacket pehnein aur low beam rakhein.') Tj ET
+1 1 1 rg BT /F2 21 Tf 70 176 Td (Live mode and labelled demo mode are kept) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 142 Td (strictly separate.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 6/10) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 513 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (Why it is different) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (Weather apps show numbers.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 312 Td (FogShield gives one spoken decision and one speed) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (a rider can obey - derived from braking physics for) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (their visibility, in Hinglish, before departure.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 7/10) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Length 677 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (Impact, measured) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (- Alerts delivered before departure) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (- Self-reported trip delays / route changes) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 312 Td (- Checklist completion) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (- Pilot: % of RED mornings where riders delay) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (  or cap speed) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 210 Td (- Longer term: fog-season crash rates on) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 176 Td (  covered corridors) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 8/10) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Length 623 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (Feasibility) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (Free weather data, browser speech, standard-library) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (Python, near-zero running cost.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (Deployable by rider unions, delivery fleets) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 244 Td (and panchayats.) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 176 Td (AI assistance disclosed. Original build for this) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 142 Td (brief. 6/6 tests pass.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 9/10) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Length 560 >>
+stream
+0.05 0.13 0.22 rg 0 0 960 540 re f
+0.5 0.83 1 rg BT /F1 40 Tf 70 450 Td (Roadmap) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 380 Td (- WhatsApp / IVR for non-smartphone users) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 346 Td (- Corridor-level alerts on known fog stretches) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 312 Td (- Fleet dashboards) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 278 Td (- Regional voice packs beyond Hinglish) Tj ET
+1 1 1 rg BT /F2 21 Tf 70 210 Td (FogShield: hear the fog before you ride into it.) Tj ET
+0.55 0.65 0.7 rg BT /F2 13 Tf 70 40 Td (FogShield Rider Alert - 10/10) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+14 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+15 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+16 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+17 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 9 0 R >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+21 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 11 0 R >>
+endobj
+22 0 obj
+<< /Type /Page /Parent 23 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 12 0 R >>
+endobj
+23 0 obj
+<< /Type /Pages /Kids [13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R] /Count 10 >>
+endobj
+24 0 obj
+<< /Type /Catalog /Pages 23 0 R >>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000000009 00000 n 
+0000000084 00000 n 
+0000000154 00000 n 
+0000000746 00000 n 
+0000001457 00000 n 
+0000002102 00000 n 
+0000002787 00000 n 
+0000003550 00000 n 
+0000004265 00000 n 
+0000004829 00000 n 
+0000005558 00000 n 
+0000006233 00000 n 
+0000006845 00000 n 
+0000006983 00000 n 
+0000007121 00000 n 
+0000007259 00000 n 
+0000007397 00000 n 
+0000007535 00000 n 
+0000007673 00000 n 
+0000007811 00000 n 
+0000007950 00000 n 
+0000008089 00000 n 
+0000008228 00000 n 
+0000008351 00000 n 
+trailer
+<< /Size 25 /Root 24 0 R >>
+startxref
+8402
+%%EOF
